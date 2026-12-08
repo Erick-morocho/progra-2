@@ -47,8 +47,8 @@ void probar(const char *texto, int esperado) {
  * arriba, abajo, izquierda o derecha.
  *
  * hundirIsla (RECURSIVA): convierte en '.' toda la isla que contiene (f, c).
- * Caso base:      (escribe aqui cual es)
- * Caso recursivo: (escribe aqui cual es)
+ * Caso base:      (cuando la posicion (f,c) esta fuera de los limites del mapa o cuando la posicion no contiene tierra ('#'))
+ * Caso recursivo: (si la posicion contiene tierra ('#'), la convertimos en agua ('.') y llamamos recursivamente a la funcion para comprobar las cuatro posiciones vecinas)
  */
 void hundirIsla(char mapa[FILAS][COLS + 1], int f, int c) {
     if(f<0 || f>= FILAS || c<0 || c>=COLS || mapa[f][c]!='#'){
